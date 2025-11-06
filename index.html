@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- #  google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Righteous&display=swap"
+      rel="stylesheet"
+    />
+    <!-- font awesmoe -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- ====== -->
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!-- ====== -->
+    <!-- main css -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" type="image/png" href="images/bookmark.png" />
+
+    <title>Bookmarker</title>
+  </head>
+  <body>
+    
+    <main>
+      <section>
+        <div class="container d-flex flex-column site-name ">
+          <h1 class=" my-5 text-center">Bookmarker</h1>
+          <form class="">
+            <h2 class="text-center"> <i class="fa-solid fa-bookmark"></i>Bookmark your favorite sites <i class="fa-solid fa-bookmark"></i></h2>
+            <div class="mb-3">
+              <i class="fa-solid fa-book"></i>
+              <label for="formGroupExampleInput" class="form-label">
+                Site Name</label
+              >
+              <input
+                  type="text"
+                  class="form-control mb-2"
+                  id="siteName"
+                  placeholder="Enter site name"
+              />
+            </div>
+            <div class="mb-3 url-name">
+              <i class="fa-solid fa-link"></i>
+              <label for="formGroupExampleInput2" class="form-label"
+                >Site URL</label
+              >
+              <input
+                   type="text"
+              class="form-control"
+              id="siteUrl"
+              placeholder="Website URL"
+              />
+            </div>
+            <button type="button" class="btn btn-danger text-center sub " >Supmit</button>
+          </form>
+          </section>
+    <section>
+      <div class="container">
+        <table class="table text-center mt-4">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Website Name</th>
+              <th>Visit</th>
+              <th>Delete</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody">
+            <!-- هنا هنضيف الصفوف من الجافا سكريبت -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+
+</main>
+<!-- ⚠️ صندوق التنبيه -->
+<div id="alertBox" class="alert-box d-none">
+
+  <div class="alert-content">
+
+    <span class="close-btn" onclick="hideAlert()">×</span>
+     <div class="dottt d-flex justify-content-start py-3 gap-2 fs-4 ">
+    <i class="fa-solid fa-circle-half-stroke text-info"></i>
+    <i class="fa-solid fa-circle-half-stroke text-danger "></i>
+    <i class="fa-solid fa-circle-half-stroke text-warning "></i>
+  </div>
+    <h4> Site Name or Url is not valid</h4>
+    <p>Please follow the rules below:</p>
+    
+      <p> <i class="fa-solid fa-circle-arrow-right text-danger"></i> Site name must contain at least 3 characters
+</p>
+      <p> <i class="fa-solid fa-circle-arrow-right text-danger "></i> Site URL must be a valid one</p>
+    
+  </div>
+</div>
+
+
+    <!-- bootstrap js file -->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- main js file -->
+    <script src="js/main.js"></script>
+  </body>
+</html>
